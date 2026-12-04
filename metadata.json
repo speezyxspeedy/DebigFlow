@@ -1,0 +1,6 @@
+{
+  "name": "DebugFlow",
+  "description": "Error Intelligence & Debugging Platform for analyzing application logs, parsing stack traces, detecting recurring error patterns, and generating structured debugging reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
